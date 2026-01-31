@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Social - Ingeniería de Sistemas UFPS</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="pepis.jpg" alt="Robot PEPIS" class="pepis-logo">
+                <span>UFPS Sistemas</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#eventos">Galería</a></li>
+                <li><a href="#proponer">Propuestas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Proyecto Social <br><span>Ingeniería de Sistemas</span></h1>
+            <p>Impulsando el cambio social a través de la tecnología y el PEP.</p>
+            <a href="#proponer" class="btn-primary">¡Propón un Evento!</a>
+        </div>
+        <div class="hero-image">
+            <img src="pepis.jpg" alt="PEPIS UFPS" class="floating-pepis">
+        </div>
+    </section>
+
+    <section id="eventos" class="section">
+        <h2 class="title">Nuestros Eventos</h2>
+        <div class="gallery-grid">
+            <div class="card">
+                <div class="img-placeholder">Foto Evento 1</div>
+                <div class="card-info">
+                    <h3>Socialización PEP</h3>
+                    <p>Fecha: 15 de Feb, 2026</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proponer" class="section glass">
+        <h2 class="title">Propón tu Idea</h2>
+        <form id="socialForm">
+            <input type="text" placeholder="Tu Nombre" required>
+            <select id="tipoProyecto">
+                <option value="pep">Socialización PEP</option>
+                <option value="social">Proyecto Comunitario</option>
+            </select>
+            <textarea placeholder="Describe tu propuesta..." rows="5" required></textarea>
+            <button type="submit" class="btn-submit">Enviar Propuesta</button>
+        </form>
+    </section>
+
+    <footer id="contacto">
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p>&copy; 2026 Ingeniería de Sistemas - UFPS Cúcuta</p>
+    </footer>
+
+    <div class="fab-container">
+        <a href="https://wa.me/tu-numero" class="fab-btn whatsapp" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <div id="chatBtn" class="fab-btn chatbot">
+            <img src="pepis.jpg" alt="Chatbot" class="mini-pepis">
+        </div>
+    </div>
+
+    <div id="chatWindow" class="chat-window hidden">
+        <div class="chat-header">PEPIS Bot</div>
+        <div class="chat-body" id="chatBody">
+            <p>¡Hola! Soy PEPIS. ¿En qué puedo ayudarte hoy?</p>
+        </div>
+        <div class="chat-footer">
+            <input type="text" id="chatInput" placeholder="Escribe un mensaje...">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
